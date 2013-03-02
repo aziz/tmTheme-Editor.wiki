@@ -1,1 +1,1 @@
-Welcome to the tmTheme-Editor wiki!
+* [[How to add your own theme to the gallery?]]
